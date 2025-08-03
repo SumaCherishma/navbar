@@ -1,0 +1,89 @@
+h1,h6{
+    text-align: center;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin:0;
+    padding:1;
+    height:40px;
+}
+
+#navbar{
+    background-color: black;
+    height: 50px;
+    width: 100%;
+    border:5px black solid;
+    backdrop-filter:blur(1);
+    position:fixed;
+}
+#navbar.scrolled{
+    background-color: transparent;
+    color: black;
+}
+#logo{
+    color:black;
+    width: 20px;
+    height:20px;
+    background-color: bisque;
+}
+
+div{
+    width:200px;
+    height: 250px;
+    display:inline-block;
+}
+
+.container{
+    width:1000px;
+    height: 600px;
+    margin-left:150px;
+    display:flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+    align-items: center;
+}
+#veg{
+    background-color: greenyellow;
+    border:5px black solid;
+}
+#non-veg{
+    background-color: orange;
+    border:5px black solid;
+}
+#snack{
+    background-color: lightpink;
+    border:5px black solid
+}
+
+p{
+    text-align: center;
+    font-weight: bold;
+}
+
+a{
+    color:chocolate;
+    margin-right: 100px;
+}
+
+input{
+    border-radius: 5px;
+    border-bottom: 10px;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+}
+
+body{
+    background-color: aquamarine;
+    background-size: cover;
+    background-image: url(https://img.freepik.com/premium-photo/food-cooking-background-stone-texture-with-sea-salt-pepper-garlic-parsley-light-grey-abstract-food-background-empty-space-text-can-be-used-food-posters-design-menu-top-view_253362-16400.jpg?w=2000);
+}
+
+button{
+    margin-top:20px;
+    box-sizing: content-box;
+    border-radius: 5px;
+    text-align: center;
+}
+
